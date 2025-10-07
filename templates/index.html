@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/style.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Video Update</h1>
+    <div class="container">
+        <div class="video" id="stage">
+            <video id="video" class="preview" controls></video>
+            <!-- <audio id="bgAudio" controls style="display:none;"></audio> -->
+            <input id="videoInput" type="file" accept=".mov,.mp4" style="display:none;">
+            <button id="btnUpload">Upload</button>
+        </div>
+
+        <div class="btn-set">
+            <div class="btn-group">
+                <h3>Change Background</h3>
+                <button class="option bg" value="origin">Original</button>
+                <button class="option bg" value="ocean">Ocean</button>
+                <button class="option bg" value="jungle">Jungle</button>
+            </div>
+
+            <div class="btn-group">
+                <h3>Change Audio</h3>
+                <button class="option ad" value="origin">Original</button>
+                <button class="option ad" value="calm">Ocean</button>
+                <button class="option ad" value="forest">Forest & Birds</button>
+            </div>
+
+            <div class="btn-group">
+                <button id="confirm" class="option" style="background-color: aquamarine;">Confirm</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="hint" class="loading" style="display: none;">
+        <img class="processing" src="../static/components/loading.gif" alt="">
+        <p>Processing video...</p>        
+    </div>
+
+    <script src="/static/main.js"></script>
+    
+</body>
+</html>
